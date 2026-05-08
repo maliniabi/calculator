@@ -1,0 +1,83 @@
+<style>
+
+    *{
+        background-color: black;
+        color: white;
+    }
+
+    input{
+        margin: 10px;
+        padding: 10px;
+        border: 1px solid white;
+    }
+
+    button{
+        cursor: pointer;
+        width: 100px;
+        margin: 10px;
+        padding: 10px;
+        border: 1px solid white;
+    }
+
+    body{
+        height: 70vh;
+        justify-items: center;
+        justify-content: center;
+    }
+
+</style>
+
+<body>
+
+<center>
+<h1>Calculator</h1>
+<input id="num1" type="Number">
+<input id="num2" type="number"><br>
+<button onclick="total()">add</button>
+<button onclick="subract()">subract</button><br>
+<button onclick="Multiply()">product</button>
+<button onclick="divide()">divide</button><br>
+<p id="R">Result</p>
+</center>
+
+<script>
+
+    function total(){
+
+    var a= Number(document.getElementById("num1").value)
+    var b=Number(document.getElementById("num2").value)
+    var total=a+b
+    document.getElementById("R").innerHTML="Result = "+total
+
+    }
+
+    function subract(){
+
+    var a= Number(document.getElementById("num1").value)
+    var b=Number(document.getElementById("num2").value)
+    var subract=a-b
+    document.getElementById("R").innerHTML="Result = "+subract
+
+    }
+
+    function Multiply(){
+
+    var a= Number(document.getElementById("num1").value)
+    var b=Number(document.getElementById("num2").value)
+    var product=a*b
+    document.getElementById("R").innerHTML="Result = "+product
+
+    }
+
+    function divide(){
+
+    var a= Number(document.getElementById("num1").value)
+    var b=Number(document.getElementById("num2").value)
+    var divide=a/b
+    document.getElementById("R").innerHTML="Result = "+divide
+
+    }
+
+
+</script>
+</body>
